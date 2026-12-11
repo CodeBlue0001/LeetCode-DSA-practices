@@ -156,6 +156,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3280-convert-date-to-binary](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -256,6 +257,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0680-valid-palindrome-ii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
