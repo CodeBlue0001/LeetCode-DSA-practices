@@ -4,7 +4,7 @@ class Solution:
         l=len(s)
         for p in words:
             r=len(p)
-            print(s[:ptr+r]," ",p,"ptr",ptr,'r',r,l)
+            
             if ptr+r <=l and p==s[ptr:ptr+r]:
                 
                 ptr+=r
