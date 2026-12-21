@@ -92,6 +92,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0169-majority-element](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0215-kth-largest-element-in-an-array) |
+| [0228-summary-ranges](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0228-summary-ranges) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0575-distribute-candies](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0628-maximum-product-of-three-numbers) |
