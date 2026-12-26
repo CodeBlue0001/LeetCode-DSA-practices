@@ -57,6 +57,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3945-digit-frequency-score) |
 ## Linked List
 |  |
@@ -124,6 +125,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [3718-smallest-missing-multiple-of-k](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3903-smallest-stable-index-i) |
@@ -215,6 +217,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -233,6 +236,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
