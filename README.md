@@ -90,6 +90,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0088-merge-sorted-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0137-single-number-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0215-kth-largest-element-in-an-array) |
@@ -248,6 +249,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0209-minimum-size-subarray-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -264,6 +266,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0125-valid-palindrome](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0151-reverse-words-in-a-string) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0876-middle-of-the-linked-list) |
