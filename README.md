@@ -385,4 +385,8 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
