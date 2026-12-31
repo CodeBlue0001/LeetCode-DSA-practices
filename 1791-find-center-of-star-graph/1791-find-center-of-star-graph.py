@@ -1,7 +1,7 @@
-class Solution:
-    def findCenter(self, edges: list[list[int]]) -> int:
-        center=edges[0]
-        for nodes in edges[:2]:
-            center=set(center)&set(nodes)
-        
-        return list(center)[0]
+class Solution(object):
+    def findCenter(self, edges):
+        """
+        :type edges: List[List[int]]
+        :rtype: int
+        """
+        return list(set(edges[0])&set(edges[1]))[0]
