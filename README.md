@@ -102,6 +102,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0628-maximum-product-of-three-numbers](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0628-maximum-product-of-three-numbers) |
 | [0636-exclusive-time-of-functions](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0704-binary-search) |
 | [1260-shift-2d-grid](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1260-shift-2d-grid) |
 | [1331-rank-transform-of-an-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1352-product-of-the-last-k-numbers) |
@@ -259,6 +260,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
