@@ -121,6 +121,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [2089-find-target-indices-after-sorting-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2126-destroying-asteroids) |
 | [2295-replace-elements-in-an-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2295-replace-elements-in-an-array) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -169,6 +170,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [2085-count-common-words-with-one-occurrence](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2409-count-days-spent-together) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3280-convert-date-to-binary](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/3280-convert-date-to-binary) |
