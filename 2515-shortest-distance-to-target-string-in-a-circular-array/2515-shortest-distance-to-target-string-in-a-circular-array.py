@@ -7,11 +7,11 @@ class Solution:
                 hash_map[word] = [pos]
             else:
                 hash_map[word] += [pos]
-        # print(hash_map)
+
         if target not in hash_map:
             return -1
-        positions = hash_map[target]
+        
         distance = float(inf)
-        for pos in positions:
-            distance=min(distance,abs((pos-startIndex+n)%n),abs((startIndex-pos+n)%n))
+        for pos in hash_map[target]:
+            distance = min(distance, abs( (pos -startIndex + n) % n),abs( ( startIndex - pos + n) % n))
         return distance
