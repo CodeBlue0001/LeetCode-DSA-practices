@@ -262,6 +262,7 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 | [0035-search-insert-position](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -393,4 +394,8 @@ This repo contains my DSA tests and leetcode solving sheets, and all my random p
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeBlue0001/LeetCode-DSA-practices/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
