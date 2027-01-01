@@ -14,5 +14,6 @@ class Solution:
         position = hash_map[target]
         distance = float(inf)
         for pos in position:
-            distance = min(distance, abs( (pos -startIndex + n) % n),abs( ( startIndex - pos + n) % n))
+            direct = abs(pos - startIndex)
+            distance = min(distance, direct, n - direct)
         return distance
